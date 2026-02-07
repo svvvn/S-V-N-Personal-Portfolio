@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="description"
+      content="SVN - Front-End Developer Portfolio. Passionate developer specializing in modern, scalable, and interactive web experiences with React, JavaScript, and UI/UX design."
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="keywords"
+      content="Front-End Developer, Web Developer, React, JavaScript, UI/UX, Portfolio, SVN"
+    />
+    <meta name="author" content="SVN - Mohamed Nasser" />
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="SVN - Front-End Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="Passionate Front-End Developer specializing in modern web experiences"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yourwebsite.com" />
+    <meta
+      property="og:image"
+      content="https://yourwebsite.com/imgs/preview.jpg"
+    />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="SVN - Front-End Developer Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Passionate Front-End Developer specializing in modern web experiences"
+    />
+    <meta
+      name="twitter:image"
+      content="https://yourwebsite.com/imgs/preview.jpg"
+    />
+
+    <title>S V N | Front-End Portfolio</title>
+
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="style.css" as="style" />
+    <link
+      rel="preload"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      as="style"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Loading Screen -->
+    <div class="loader" aria-label="Loading page content">
+      <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Background Layers -->
+    <div class="bg-container" aria-hidden="true">
+      <div
+        class="bg-layer active"
+        style="background-image: url('imgs/BACKGROUND.jpg')"
+        role="img"
+        aria-label="Background image 1"
+      ></div>
+      <div
+        class="bg-layer"
+        style="background-image: url('imgs/IMG_1767.jpg')"
+        role="img"
+        aria-label="Background image 2"
+      ></div>
+      <div
+        class="bg-layer"
+        style="
+          background-image: url('imgs/Gemini_Generated_Image_jzzrj9jzzrj9jzzr.png');
+        "
+        role="img"
+        aria-label="Background image 3"
+      ></div>
+    </div>
+    <div class="overlay" aria-hidden="true"></div>
+
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <nav class="glass-nav" role="navigation" aria-label="Main navigation">
+      <div class="nav-content">
+        <a href="#hero" class="logo" aria-label="SVN - Go to home">S V N</a>
+        <div class="links">
+          <a href="#hero" aria-label="Navigate to home section">Home</a>
+          <a href="#about" aria-label="Navigate to about section">About</a>
+          <a href="#projects" aria-label="Navigate to projects section"
+            >Projects</a
+          >
+          <a href="#contact" aria-label="Navigate to contact section"
+            >Contact</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <main id="main-content">
+      <!-- HERO SECTION -->
+      <section id="hero" class="hero-section" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <h1 id="hero-title" class="glow-text">S V N</h1>
+          <p class="sub-title s-left">Front-End Developer</p>
+          <p class="tagline s-right" aria-live="polite" aria-atomic="true">
+            <span id="typingg"></span>
+          </p>
+
+          <div class="cta-group">
+            <a
+              href="#projects"
+              class="btn btn-primary"
+              aria-label="View my projects"
+              >View Projects</a
+            >
+            <a href="#contact" class="btn btn-outline" aria-label="Contact me"
+              >Contact Me</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT SECTION -->
+      <section id="about" class="section" aria-labelledby="about-title">
+        <div class="container reveal">
+          <h2 id="about-title" class="section-title">About Me</h2>
+          <h3 class="hero" aria-live="polite" aria-atomic="true">
+            Hi, I'm <span id="typing"></span>
+          </h3>
+          <div class="glass-card about-box">
+            <p class="about-text s-left">
+              I'm <strong>SVN</strong>, a passionate
+              <strong>Front-End Developer</strong> focused on building modern,
+              scalable, and interactive web experiences.
+            </p>
+            <p>
+              I specialize in crafting <strong>Admin Dashboards</strong>, clean
+              <strong>UI interfaces</strong>, and smooth user interactions.
+            </p>
+
+            <p class="about-text s-right">
+              I care deeply about details, performance, and user experience.
+            </p>
+            <p>
+              My goal is to turn ideas into real, functional products that look
+              great and feel smooth to use.
+            </p>
+
+            <div class="skills-grid" role="list" aria-label="Technical skills">
+              <span class="skill-pill" role="listitem">HTML5</span>
+              <span class="skill-pill" role="listitem">CSS3</span>
+              <span class="skill-pill" role="listitem">CSS Animations</span>
+              <span class="skill-pill" role="listitem">JavaScript (ES6+)</span>
+              <span class="skill-pill" role="listitem">React.js</span>
+              <span class="skill-pill" role="listitem">UI / UX</span>
+              <span class="skill-pill" role="listitem">Git</span>
+              <span class="skill-pill" role="listitem">GitHub</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS SECTION -->
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <div class="container">
+          <h2 id="projects-title" class="section-title reveal">
+            Featured Projects
+          </h2>
+
+          <div class="projects-grid">
+            <!-- Project 1 -->
+            <article
+              class="project-card reveal"
+              aria-labelledby="project1-title"
+            >
+              <div class="project-badge s-left">Web App & AI</div>
+              <h3 id="project1-title" class="s-right">AI Medical Assistant</h3>
+              <p>
+                A Medical AI assistant that processes user messages and generates intelligent responses using OpenRouter's AI model. The assistant is designed to act as a professional medical care assistant, ensuring accurate and context-aware replies.
+              </p>
+              <div class="card-footer">
+                <span>HTML • CSS • JS • Express.js • Node.js • OpenRouter</span>
+                <a
+                  href="https://github.com/svvvn/AI-Medical-Assistant-API"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View AI Medical Assistant project on GitHub"
+                >
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square"
+                    aria-hidden="true"
+                  ></i>
+                </a>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article
+              class="project-card reveal"
+              aria-labelledby="project2-title"
+            >
+              <div class="project-badge s-left">Web App</div>
+              <h3 id="project2-title" class="s-right">To-Do App</h3>
+              <p>
+                A lightweight task management application designed to help
+                people organize their daily activities effortlessly. Built with
+                a focus on speed and simplicity, it allows you to create, track,
+                and manage your priorities in one clean interface.
+              </p>
+              <div class="card-footer">
+                <span>JS • HTML • CSS</span>
+                <a
+                  href="https://github.com/svvvn/To-Do-App"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View To-Do App project on GitHub"
+                >
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square"
+                    aria-hidden="true"
+                  ></i>
+                </a>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article
+              class="project-card reveal"
+              aria-labelledby="project3-title"
+            >
+              <div class="project-badge s-left">Web App</div>
+              <h3 id="project3-title" class="s-right">
+                Text To Speech Converter
+              </h3>
+              <p>
+                Simple Text-to-Speech (TTS) application that converts written
+                text into spoken words. It provides an easy-to-use interface for
+                users to input text and hear it read aloud.
+              </p>
+              <div class="card-footer">
+                <span>JS • HTML • CSS</span>
+                <a
+                  href="https://github.com/svvvn/Text-To-Speech-Converter"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View Text To Speech Converter project on GitHub"
+                >
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square"
+                    aria-hidden="true"
+                  ></i>
+                </a>
+              </div>
+            </article>
+
+            <!-- Project 4 -->
+            <article
+              class="project-card reveal"
+              aria-labelledby="project4-title"
+            >
+              <div class="project-badge s-left">Web App</div>
+              <h3 id="project4-title" class="s-right">Random Quotes</h3>
+              <p>
+                A minimalist web app showcasing a personal collection of
+                original quotes. Built with Vanilla JS, HTML5, and CSS3, this
+                project features a custom-curated database of thoughts and
+                reflections, delivered through a clean and responsive interface.
+              </p>
+              <div class="card-footer">
+                <span>JS • API • HTML/CSS</span>
+                <a
+                  href="https://github.com/svvvn/Random-Quotes"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View Random Quotes project on GitHub"
+                >
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square"
+                    aria-hidden="true"
+                  ></i>
+                </a>
+              </div>
+            </article>
+
+            <!-- Project 5 -->
+            <article
+              class="project-card reveal"
+              aria-labelledby="project5-title"
+            >
+              <div class="project-badge s-right">Website</div>
+              <h3 id="project5-title" class="s-left">Personal Website</h3>
+              <p>
+                clean and focused personal portfolio showcasing real projects,
+                practical skills, and continuous growth as a frontend developer.
+                Built with strong fundamentals, this portfolio reflects my
+                approach to development: ship fast, learn deeply, and improve
+                constantly.
+              </p>
+              <div class="card-footer">
+                <span>HTML • CSS • JS • React</span>
+                <a
+                  href="https://github.com/svvvn/S-V-N-Personal-Portfolio"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View Personal Website project on GitHub"
+                >
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square"
+                    aria-hidden="true"
+                  ></i>
+                </a>
+              </div>
+            </article>
+
+            <!-- Project 6 -->
+            <article
+              class="project-card reveal"
+              aria-labelledby="project6-title"
+            >
+              <div class="project-badge s-left">Web Landing Page</div>
+              <h3 id="project6-title" class="s-right">Animated Login Page</h3>
+              <p>
+                A modern and visually appealing Animated Login Page designed with smooth transitions and engaging user interactions.
+The interface focuses on simplicity, clarity, and fluid animations to deliver a seamless and enjoyable login experience.
+              </p>
+              <div class="card-footer">
+                <span>JS • HTML • CSS • CSS Animation</span>
+                <a
+                  href="https://github.com/svvvn/Animated-LoginPage"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View Animated Login Page project on GitHub"
+                >
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square"
+                    aria-hidden="true"
+                  ></i>
+                </a>
+              </div>
+            </article>
+
+            <!-- Project 7 -->
+            <article
+              class="project-card reveal"
+              aria-labelledby="project7-title"
+            >
+              <div class="project-badge s-left">Extension Web</div>
+              <h3 id="project7-title" class="s-right">Rain Extension</h3>
+              <p>
+                Adds a realistic rain animation to your website background for a
+                dynamic and immersive experience.
+              </p>
+              <div class="card-footer">
+                <span>JS • HTML • CSS • Canvas Animation</span>
+                <a
+                  href="https://github.com/svvvn/Rain-Extension-Web"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View Rain Extension project on GitHub"
+                >
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square"
+                    aria-hidden="true"
+                  ></i>
+                </a>
+              </div>
+            </article>
+
+            <!-- Project 8 -->
+            <article
+              class="project-card reveal"
+              aria-labelledby="project8-title"
+            >
+              <div class="project-badge s-left">Web App</div>
+              <h3 id="project8-title" class="s-right">Check - Internet</h3>
+              <p>
+                A simple and lightweight web application that detects user
+                online/offline status in real time using JavaScript.
+              </p>
+              <div class="card-footer">
+                <span>HTML • CSS • JS </span>
+                <a
+                  href="https://github.com/svvvn/Check-Internet"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View Check-Internet project on GitHub"
+                >
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square"
+                    aria-hidden="true"
+                  ></i>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section id="contact" class="section" aria-labelledby="contact-title">
+        <div class="container reveal">
+          <h2 id="contact-title" class="section-title">
+            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+            Let's Connect
+          </h2>
+
+          <div class="contact-card glass-card">
+            <p>Interested in working together?</p>
+            <div
+              class="social-icons"
+              role="list"
+              aria-label="Social media links"
+            >
+              <a
+                href="mailto:sevven777111@gmail.com"
+                aria-label="Send email to SVN"
+                role="listitem"
+              >
+                <i class="fa-solid fa-envelope s-left" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://github.com/svvvn"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit SVN's GitHub profile"
+                role="listitem"
+              >
+                <i class="fa-brands fa-github s-left" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/mohamed-nasser-seven/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit SVN's LinkedIn profile"
+                role="listitem"
+              >
+                <i class="fa-brands fa-linkedin s-right" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://wa.me/201227992213"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Contact SVN on WhatsApp"
+                role="listitem"
+              >
+                <i class="fa-brands fa-whatsapp s-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="main-footer" role="contentinfo">
+      <p>
+        &copy; 2026 Designed with <span aria-label="love">❤️</span> by S V N.
+        All rights reserved.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
